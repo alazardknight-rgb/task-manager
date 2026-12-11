@@ -67,7 +67,7 @@
         <div class="col-md-3"> <button class="tasks-button" >Задачи</button></div>
         <div class="col-md-3"> <button class="task-button">Добавить Задачу</button></div>
         <div class="col-md-3"> <select class="tasks-select"><option>Сортировка: новые сначала</option></select></div>
-        <div class="col-md-3"></div>
+        <div class="col-md-3"> </div>
     </form>
     <div class="row"></div>
 </div>
