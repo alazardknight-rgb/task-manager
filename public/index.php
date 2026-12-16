@@ -53,6 +53,11 @@
             background-color: #fff;
             border-radius: 3px;
         }
+        .type-placeholder{
+            padding: 10px;
+            background-color: #fff;
+            border-radius: 3px;
+        }
     </style>
 </head>
 <body>
@@ -67,9 +72,30 @@
         <div class="col-md-3"> <button class="tasks-button" >Задачи</button></div>
         <div class="col-md-3"> <button class="task-button">Добавить Задачу</button></div>
         <div class="col-md-3"> <select class="tasks-select"><option>Сортировка: новые сначала</option></select></div>
-        <div class="col-md-3"> </div>
+        <div class="col-md-3"> <input type="text" placeholder="Поиск по названию..." name="search"></div>
     </form>
     <div class="row"></div>
+</div>
+<div class="container tasks-body">
+    <div class="col-md-12 header-title tasks-button"> <h1>Подготовить отчёт по проэкту</h1> <h2>Необходимо подготовить итоговый отчет по проекту за ноябрь, включив основные метрики
+            и выводы.</h2></div>
+</div>
+
+</div>
+<div>
+    <div class="container tasks-body">
+        <div class="col-md-12 header-title tasks-button"> <h1>Обновить зависимости</h1> <h2>Обновить версии всех зависимостей в проекте и проверить работоспособность.</h2></div>
+    </div>
+</div>
+<div>
+    <div class="container tasks-body">
+        <div class="col-md-12 header-title tasks-button"> <h1>Исправить ошибку на сайте</h1> <h2>Починить отображение блока на мобильных устройствах.</h2></div>
+    </div>
+</div>
+<div>
+    <div class="container tasks-body2">
+        <div class="col-md-12 header-title tasks-button"> <h1 >Подготовить презентацию</h1> <h2 >Сделать презентацию по новому функционалу продукта.</h2></div>
+    </div>
 </div>
 </body>
 </html>
